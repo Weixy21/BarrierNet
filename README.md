@@ -27,7 +27,7 @@ There are two models in this example: barrier_net and state_net. The state_net i
 Download training data (change the path in train_split.csv, test_split.csv, and val_split.csv to your local path, otherwise, you may generate the csv files by yourself): https://drive.google.com/file/d/1cV9ByK0qGtRDv32uhPMqgRbQUP1hYQPZ/view?usp=drive_link
 ```
 conda activate bnet
-cd driving
+cd Driving
 bash scripts/run_example.sh --data-src ./your_path_to_data/data
 ```
 
